@@ -1,0 +1,6 @@
+FROM openjdk:17-jdk-slim
+EXPOSE 8080
+COPY target/spring-boot-crud.jar spring-boot-crud.jar
+
+# Command to run the Spring Boot jar
+ENTRYPOINT ["java", "-jar", "spring-boot-crud.jar"]
